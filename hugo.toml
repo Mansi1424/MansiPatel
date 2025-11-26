@@ -1,0 +1,4 @@
+baseURL = 'https://mansipatel.gitbub.io'
+languageCode = 'en-us'
+title = 'Mansi Patel'
+theme = "hugo-resume-master"
